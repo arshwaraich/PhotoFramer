@@ -1,0 +1,3 @@
+- Create a web app that takes in a picture or video and 'frames' it with a white or black frame. It should output the framed video or photo. The user should be able to pick between different sized frames (16:9,4:3 etc), landscape or horizontal for the frame and the placement of the media in the frame. The media can be landscape or horizontal, always centered
+- Use next js and rmb ill have the app running during dev so you dont need to start it
+- Make it a one page application, it should fit in a mobile sized screen. like an iOS app
